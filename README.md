@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **5** | 0 | 5 | 0 | `2027-01-01` |
+| **6** | 0 | 6 | 0 | `2027-01-01` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (5)
+### DSA (6)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -22,6 +22,7 @@ POTD](./DSA/Arrays/distinct-numbers-in-each-subarray) | [CPP](./DSA/Arrays/disti
 | 0003 | [Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [CPP](./DSA/General/kadane's-algorithm/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0004 | [Majority Element-I](./DSA/General/majority-element-i) | [CPP](./DSA/General/majority-element-i/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0005 | [Majority Element-II](./DSA/General/majority-element-ii) | [CPP](./DSA/General/majority-element-ii/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0006 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [CPP](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
 
 ---
 
