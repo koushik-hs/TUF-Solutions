@@ -6,19 +6,20 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **2** | 0 | 2 | 0 | `2027-01-01` |
+| **3** | 0 | 3 | 0 | `2027-01-01` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (2)
+### DSA (3)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [393. Binary Subarrays With Sum](./DSA/Arrays/binary-subarrays-with-sum) | [CPP](./DSA/Arrays/binary-subarrays-with-sum/solution.cpp) | ⚪ Unspecified | `Binary-Search` | `2027-01-01` |
 | 0002 | [226. Distinct Numbers in Each Subarray
 POTD](./DSA/Arrays/distinct-numbers-in-each-subarray) | [CPP](./DSA/Arrays/distinct-numbers-in-each-subarray/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0003 | [Majority Element-I](./DSA/General/majority-element-i) | [CPP](./DSA/General/majority-element-i/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
 
 ---
 
