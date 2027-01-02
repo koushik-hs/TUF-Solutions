@@ -6,26 +6,27 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **10** | 0 | 10 | 0 | `2027-01-02` |
+| **11** | 0 | 11 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (9)
+### DSA (10)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [3 Sum](./DSA/General/3-sum) | [CPP](./DSA/General/3-sum/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-02` |
-| 0002 | [393. Binary Subarrays With Sum](./DSA/Arrays/binary-subarrays-with-sum) | [CPP](./DSA/Arrays/binary-subarrays-with-sum/solution.cpp) | ⚪ Unspecified | `Binary-Search` | `2027-01-01` |
-| 0003 | [342. Count number of Nice subarrays
+| 0002 | [4 Sum](./DSA/General/4-sum) | [CPP](./DSA/General/4-sum/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0003 | [393. Binary Subarrays With Sum](./DSA/Arrays/binary-subarrays-with-sum) | [CPP](./DSA/Arrays/binary-subarrays-with-sum/solution.cpp) | ⚪ Unspecified | `Binary-Search` | `2027-01-01` |
+| 0004 | [342. Count number of Nice subarrays
 POTD](./DSA/Arrays/count-number-of-nice-subarrays) | [CPP](./DSA/Arrays/count-number-of-nice-subarrays/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
-| 0004 | [Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [CPP](./DSA/General/kadane's-algorithm/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0005 | [Majority Element-I](./DSA/General/majority-element-i) | [CPP](./DSA/General/majority-element-i/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0006 | [Majority Element-II](./DSA/General/majority-element-ii) | [CPP](./DSA/General/majority-element-ii/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0007 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [CPP](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
-| 0008 | [Next Permutation](./DSA/Recursion/next-permutation) | [CPP](./DSA/Recursion/next-permutation/solution.cpp) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
-| 0009 | [Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [CPP](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
+| 0005 | [Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [CPP](./DSA/General/kadane's-algorithm/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0006 | [Majority Element-I](./DSA/General/majority-element-i) | [CPP](./DSA/General/majority-element-i/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0007 | [Majority Element-II](./DSA/General/majority-element-ii) | [CPP](./DSA/General/majority-element-ii/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0008 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [CPP](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0009 | [Next Permutation](./DSA/Recursion/next-permutation) | [CPP](./DSA/Recursion/next-permutation/solution.cpp) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
+| 0010 | [Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [CPP](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
 
 ---
 
